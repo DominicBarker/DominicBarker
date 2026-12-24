@@ -8,7 +8,7 @@ Active-duty U.S. Army soldier and B.S. Cybersecurity Technology student at UMGC 
 - **Home Lab:** Local VirtualBox lab running Windows + Ubuntu endpoints shipping telemetry to a SIEM
 
 ### Featured Repositories
-- **[cybersecurity-lab-notes](https://github.com/DomoBarker/cybersecurity-lab-notes)** — Hands-on lab write-ups, detection rules, Python scripts, and AI security notes
+- **[cybersecurity-lab-notes](https://github.com/DominicBarker/cybersecurity-lab-notes)** — Hands-on lab write-ups, detection rules, Python scripts, and AI security notes
 
 ### Core Foundations & Tools
 `Linux` · `Windows Event Logs` · `TCP/IP & Networking` · `Splunk / Wazuh` · `Sigma` · `Python` · `Git`
